@@ -1,0 +1,275 @@
+{
+  "users": [
+    {
+      "id": "user1",
+      "name": "Thomas Dubois",
+      "username": "thomas",
+      "email": "thomas@example.com",
+      "image": "/placeholder.svg?height=40&width=40",
+      "bio": "Passionné d'écriture et de journalisme",
+      "role": "SUPER_ADMIN",
+      "createdAt": "2023-01-15T08:30:00.000Z",
+      "updatedAt": "2023-05-20T14:45:00.000Z",
+      "followers": 124,
+      "following": 87,
+      "contentCount": 42
+    },
+    {
+      "id": "user2",
+      "name": "Sophie Martin",
+      "username": "sophie",
+      "email": "sophie@example.com",
+      "image": "/placeholder.svg?height=40&width=40",
+      "bio": "J'aime partager mes pensées et mes histoires",
+      "role": "ADMIN",
+      "createdAt": "2023-02-10T10:15:00.000Z",
+      "updatedAt": "2023-06-05T09:20:00.000Z",
+      "followers": 78,
+      "following": 45,
+      "contentCount": 23
+    },
+    {
+      "id": "user3",
+      "name": "Lucas Bernard",
+      "username": "lucas",
+      "email": "lucas@example.com",
+      "image": "/placeholder.svg?height=40&width=40",
+      "bio": "Créateur de contenu audio et écrivain amateur",
+      "role": "USER",
+      "createdAt": "2023-03-05T15:45:00.000Z",
+      "updatedAt": "2023-06-12T11:30:00.000Z",
+      "followers": 56,
+      "following": 32,
+      "contentCount": 18
+    },
+    {
+      "id": "user4",
+      "name": "Emma Petit",
+      "username": "emma",
+      "email": "emma@example.com",
+      "image": "/placeholder.svg?height=40&width=40",
+      "bio": "J'adore raconter des histoires et partager mes expériences",
+      "role": "USER",
+      "createdAt": "2023-04-20T09:10:00.000Z",
+      "updatedAt": "2023-06-18T16:25:00.000Z",
+      "followers": 42,
+      "following": 28,
+      "contentCount": 15
+    },
+    {
+      "id": "user5",
+      "name": "Antoine Leroy",
+      "username": "antoine",
+      "email": "antoine@example.com",
+      "image": "/placeholder.svg?height=40&width=40",
+      "bio": "Passionné de podcasts et d'écriture",
+      "role": "USER",
+      "createdAt": "2023-05-15T14:20:00.000Z",
+      "updatedAt": "2023-06-20T10:15:00.000Z",
+      "followers": 35,
+      "following": 19,
+      "contentCount": 10
+    }
+  ],
+  "contents": [
+    {
+      "id": "content1",
+      "title": "Mon premier journal vocal",
+      "content": "Aujourd'hui, j'ai décidé de commencer à tenir un journal vocal. C'est une nouvelle expérience pour moi, mais je pense que cela m'aidera à mieux exprimer mes pensées.",
+      "audioUrl": "/audio/sample1.mp3",
+      "type": "VOICE",
+      "isPrivate": false,
+      "createdAt": "2023-06-01T09:30:00.000Z",
+      "updatedAt": "2023-06-01T09:30:00.000Z",
+      "userId": "user1",
+      "user": {
+        "id": "user1",
+        "name": "Thomas Dubois",
+        "username": "thomas",
+        "image": "/placeholder.svg?height=40&width=40"
+      },
+      "likesCount": 15,
+      "commentsCount": 3,
+      "sharesCount": 2,
+      "tags": ["journal", "audio", "personnel"]
+    },
+    {
+      "id": "content2",
+      "title": "Réflexions sur la vie",
+      "content": "La vie est un voyage rempli de hauts et de bas. Aujourd'hui, je réfléchis à mon parcours et aux choix que j'ai faits jusqu'à présent.",
+      "type": "JOURNAL",
+      "isPrivate": true,
+      "createdAt": "2023-06-05T14:45:00.000Z",
+      "updatedAt": "2023-06-05T14:45:00.000Z",
+      "userId": "user2",
+      "user": {
+        "id": "user2",
+        "name": "Sophie Martin",
+        "username": "sophie",
+        "image": "/placeholder.svg?height=40&width=40"
+      },
+      "likesCount": 0,
+      "commentsCount": 0,
+      "sharesCount": 0,
+      "tags": ["réflexion", "personnel", "vie"]
+    },
+    {
+      "id": "content3",
+      "title": "L'aventure dans les montagnes",
+      "content": "Le week-end dernier, je suis parti en randonnée dans les montagnes. C'était une expérience incroyable que je voulais partager avec vous tous.",
+      "type": "STORY",
+      "isPrivate": false,
+      "createdAt": "2023-06-10T11:20:00.000Z",
+      "updatedAt": "2023-06-10T11:20:00.000Z",
+      "userId": "user3",
+      "user": {
+        "id": "user3",
+        "name": "Lucas Bernard",
+        "username": "lucas",
+        "image": "/placeholder.svg?height=40&width=40"
+      },
+      "likesCount": 28,
+      "commentsCount": 7,
+      "sharesCount": 5,
+      "tags": ["aventure", "montagne", "randonnée"]
+    },
+    {
+      "id": "content4",
+      "title": "Mes pensées du jour",
+      "content": "Aujourd'hui a été une journée productive. J'ai terminé plusieurs tâches importantes et j'ai pris du temps pour moi.",
+      "type": "JOURNAL",
+      "isPrivate": false,
+      "createdAt": "2023-06-15T18:30:00.000Z",
+      "updatedAt": "2023-06-15T18:30:00.000Z",
+      "userId": "user4",
+      "user": {
+        "id": "user4",
+        "name": "Emma Petit",
+        "username": "emma",
+        "image": "/placeholder.svg?height=40&width=40"
+      },
+      "likesCount": 12,
+      "commentsCount": 2,
+      "sharesCount": 1,
+      "tags": ["journal", "quotidien", "productivité"]
+    },
+    {
+      "id": "content5",
+      "title": "Podcast sur la créativité",
+      "content": "Dans cet épisode, je discute de l'importance de la créativité dans notre vie quotidienne et comment la cultiver.",
+      "audioUrl": "/audio/sample2.mp3",
+      "type": "VOICE",
+      "isPrivate": false,
+      "createdAt": "2023-06-20T10:15:00.000Z",
+      "updatedAt": "2023-06-20T10:15:00.000Z",
+      "userId": "user5",
+      "user": {
+        "id": "user5",
+        "name": "Antoine Leroy",
+        "username": "antoine",
+        "image": "/placeholder.svg?height=40&width=40"
+      },
+      "likesCount": 20,
+      "commentsCount": 5,
+      "sharesCount": 8,
+      "tags": ["podcast", "créativité", "développement personnel"]
+    }
+  ],
+  "comments": [
+    {
+      "id": "comment1",
+      "text": "J'adore ton journal vocal ! C'est une super idée de partager tes pensées de cette façon.",
+      "createdAt": "2023-06-01T10:15:00.000Z",
+      "updatedAt": "2023-06-01T10:15:00.000Z",
+      "userId": "user2",
+      "contentId": "content1",
+      "user": {
+        "id": "user2",
+        "name": "Sophie Martin",
+        "username": "sophie",
+        "image": "/placeholder.svg?height=40&width=40"
+      }
+    },
+    {
+      "id": "comment2",
+      "text": "Ta voix est très apaisante. J'ai hâte d'écouter tes prochains enregistrements.",
+      "createdAt": "2023-06-01T11:30:00.000Z",
+      "updatedAt": "2023-06-01T11:30:00.000Z",
+      "userId": "user3",
+      "contentId": "content1",
+      "user": {
+        "id": "user3",
+        "name": "Lucas Bernard",
+        "username": "lucas",
+        "image": "/placeholder.svg?height=40&width=40"
+      }
+    },
+    {
+      "id": "comment3",
+      "text": "Merci pour ce partage ! Ça m'inspire à commencer mon propre journal vocal.",
+      "createdAt": "2023-06-02T09:45:00.000Z",
+      "updatedAt": "2023-06-02T09:45:00.000Z",
+      "userId": "user4",
+      "contentId": "content1",
+      "user": {
+        "id": "user4",
+        "name": "Emma Petit",
+        "username": "emma",
+        "image": "/placeholder.svg?height=40&width=40"
+      }
+    },
+    {
+      "id": "comment4",
+      "text": "Ton récit est captivant ! J'ai l'impression d'avoir fait cette randonnée avec toi.",
+      "createdAt": "2023-06-10T12:20:00.000Z",
+      "updatedAt": "2023-06-10T12:20:00.000Z",
+      "userId": "user1",
+      "contentId": "content3",
+      "user": {
+        "id": "user1",
+        "name": "Thomas Dubois",
+        "username": "thomas",
+        "image": "/placeholder.svg?height=40&width=40"
+      }
+    },
+    {
+      "id": "comment5",
+      "text": "Quelle belle aventure ! Ça me donne envie d'aller en montagne ce week-end.",
+      "createdAt": "2023-06-10T13:10:00.000Z",
+      "updatedAt": "2023-06-10T13:10:00.000Z",
+      "userId": "user2",
+      "contentId": "content3",
+      "user": {
+        "id": "user2",
+        "name": "Sophie Martin",
+        "username": "sophie",
+        "image": "/placeholder.svg?height=40&width=40"
+      }
+    }
+  ],
+  "stats": {
+    "users": 125,
+    "contents": 287,
+    "comments": 543,
+    "likes": 1254,
+    "shares": 342,
+    "newUsersLast7Days": 15,
+    "newContentsLast7Days": 42,
+    "newCommentsLast7Days": 87,
+    "newLikesLast7Days": 156
+  },
+  "contentsByType": [
+    {
+      "type": "JOURNAL",
+      "_count": 145
+    },
+    {
+      "type": "STORY",
+      "_count": 87
+    },
+    {
+      "type": "VOICE",
+      "_count": 55
+    }
+  ]
+}
